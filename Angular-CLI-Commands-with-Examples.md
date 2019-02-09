@@ -17,7 +17,28 @@ This displays the version you have installed:
 node: 6.10.0
 os: darwin x64
 ```
+## Angular CLI Commands
+### ng add
+ng add - This Angular CLI command adds support for an external library to your project.
+```
+ng add <collection> [options]
+```
+Example: Below examples demonstrate the usage of ng add command:
+* ng add @angular/pwa — Turn your application into a PWA by adding an app manifest and service worker
+* ng add @ng-bootstrap/schematics — Add ng-bootstrap to your application
+* ng add @angular/material — Install and setup Angular Material and theming and register new starter components into ng generate
+* ng add @clr/angular — Install and setup Clarity from VMWare
+* ng add @angular/elements — Add the needed document-register-element.js polyfill and dependencies for Angular Elements 
 
+Read more about ng add the command at https://angular.io/cli/add
+### ng build
+Compiles an Angular app into an output directory named dist/ at the given output path. Must be executed from within a workspace directory.
+```
+ng build <project> [options]
+ng b <project> [options]
+```
+Example: 
+ng add <collection> [options]
 ## CLI command-language syntax
 Command syntax is shown as follows:
 ```
